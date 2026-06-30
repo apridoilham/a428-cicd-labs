@@ -3,6 +3,7 @@ pipeline {
     environment {
         CI = 'true'
         PATH = "/usr/local/bin:/opt/homebrew/bin:${env.PATH}"
+        NODE_OPTIONS = '--openssl-legacy-provider'
     }
     stages {
         stage('Build') {
